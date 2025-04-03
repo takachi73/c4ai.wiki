@@ -1,0 +1,26 @@
+QC-HPC resources
+
+## Conference / Workshop
+- HPCQC https://www.hpcqc.org/home
+- HPCQS https://www.hpcqs.eu/
+- First Workshop on Dependability Challenges in Hybrid Classical-Quantum Computing Systems https://dchcqcs.github.io/
+- HPQCI https://hpqci.github.io/
+
+## Github
+- https://github.com/HROlive/Introduction-to-Quantum-Computing-Hybrid-HPC-QC-Systems
+  - https://enccs.github.io/nordiquest-workshop/
+- https://github.com/broadinstitute/epi-SHARE-seq-pipeline
+- https://github.com/Sam-Bieberich/HPC-QC-Workflows
+- https://github.com/eclipse-xacc/xacc
+
+## Papers
+1. Bridging HPC and Quantum Systems using Scientific Workflows https://arxiv.org/abs/2310.03286
+1. Integrating Quantum Computing Resources into Scientific HPC Ecosystems https://arxiv.org/abs/2408.16159
+1. Building a Software Stack for Quantum-HPC Integration https://arxiv.org/abs/2503.01787
+1. Workflows Community Summit 2024: Future Trends and Challenges in Scientific Workflows https://arxiv.org/abs/2410.14943
+1. A Software Platform to Support Disaggregated Quantum Accelerators https://ieeexplore.ieee.org/document/10820583
+1. A Conceptual Architecture for a Quantum-HPC Middleware https://arxiv.org/abs/2308.06608
+1. High Performance Computing and Quantum Computing Integration Framework Architecture and Requirements Document https://www.osti.gov/servlets/purl/2455092
+
+## Applications
+1. Defining quantum-ready primitives for hybrid HPC-QC supercomputing: a case study in Hamiltonian simulation https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1528985/full
