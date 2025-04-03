@@ -22,6 +22,8 @@ QC-HPC resources
 1. A Conceptual Architecture for a Quantum-HPC Middleware https://arxiv.org/abs/2308.06608
 1. High Performance Computing and Quantum Computing Integration Framework Architecture and Requirements Document https://www.osti.gov/servlets/purl/2455092
 1. Rethinking Programming Paradigms in the QC-HPC Context https://arxiv.org/abs/2406.03330
+1. Exploring Hybrid Classical-Quantum Compute Systems through Simulation https://ieeexplore.ieee.org/document/10313869
+1. SCIM MILQ: An HPC Quantum Scheduler https://arxiv.org/abs/2404.03512
 
 ## Applications
 1. Defining quantum-ready primitives for hybrid HPC-QC supercomputing: a case study in Hamiltonian simulation https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1528985/full
