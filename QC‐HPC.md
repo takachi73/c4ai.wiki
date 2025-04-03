@@ -24,6 +24,7 @@ QC-HPC resources
 1. Rethinking Programming Paradigms in the QC-HPC Context https://arxiv.org/abs/2406.03330
 1. Exploring Hybrid Classical-Quantum Compute Systems through Simulation https://ieeexplore.ieee.org/document/10313869
 1. SCIM MILQ: An HPC Quantum Scheduler https://arxiv.org/abs/2404.03512
+1. Scheduling of Operations in Quantum Compiler https://arxiv.org/abs/2011.04936
 
 ## Applications
 1. Defining quantum-ready primitives for hybrid HPC-QC supercomputing: a case study in Hamiltonian simulation https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1528985/full
