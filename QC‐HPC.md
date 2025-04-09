@@ -5,6 +5,7 @@ QC-HPC resources
 - HPCQS https://www.hpcqs.eu/
 - First Workshop on Dependability Challenges in Hybrid Classical-Quantum Computing Systems https://dchcqcs.github.io/
 - HPQCI https://hpqci.github.io/
+- FOSDM Quantum Computing Track https://fosdem.org/2025/schedule/track/quantum/
 
 ## Github
 - https://github.com/HROlive/Introduction-to-Quantum-Computing-Hybrid-HPC-QC-Systems
