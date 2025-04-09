@@ -25,6 +25,12 @@ QC-HPC resources
 1. Exploring Hybrid Classical-Quantum Compute Systems through Simulation https://ieeexplore.ieee.org/document/10313869
 1. SCIM MILQ: An HPC Quantum Scheduler https://arxiv.org/abs/2404.03512
 1. Scheduling of Operations in Quantum Compiler https://arxiv.org/abs/2011.04936
+1. Toward a Unified Hybrid HPCQC Toolchain https://arxiv.org/abs/2309.01661
 
 ## Applications
 1. Defining quantum-ready primitives for hybrid HPC-QC supercomputing: a case study in Hamiltonian simulation https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1528985/full
+
+## IR related
+1. A MLIR Dialect for Quantum Assembly Languages https://arxiv.org/abs/2101.11365
+1. Domain-Specific Multi-Level Rewriting for HPC: A Case Study with MLIR https://research.google/pubs/domain-specific-multi-level-rewriting-for-hpc-a-case-study-with-mlir/
+1. Quantum-Classical Compilation with the MLIR https://mlir.llvm.org/OpenMeetings/2021-05-27-Quantum-Classical-Compilation-with-MLIR.pdf https://www.youtube.com/watch?v=_qXCzP5YAZY
