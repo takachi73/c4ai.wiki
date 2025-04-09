@@ -26,6 +26,9 @@ QC-HPC resources
 1. SCIM MILQ: An HPC Quantum Scheduler https://arxiv.org/abs/2404.03512
 1. Scheduling of Operations in Quantum Compiler https://arxiv.org/abs/2011.04936
 1. Toward a Unified Hybrid HPCQC Toolchain https://arxiv.org/abs/2309.01661
+1. Programming tools for Analogue Quantum Computing in the High-Performance Computing Context -- A Review https://arxiv.org/abs/2501.16943
+1. SPOKE 1 FUTURE HPC & BIG DATA / FLAGSHIP 3: Survey of State-of-the-art Approaches and Gap Analysis on HPC dev tools https://www.supercomputing-icsc.it/wp-content/uploads/2024/01/FL3_D4.pdf
+1. Pilot-Quantum: A Quantum-HPC Middleware for Resource, Workload and Task Management https://arxiv.org/abs/2412.18519
 
 ## Applications
 1. Defining quantum-ready primitives for hybrid HPC-QC supercomputing: a case study in Hamiltonian simulation https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1528985/full
