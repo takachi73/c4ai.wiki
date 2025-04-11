@@ -31,6 +31,7 @@ QC-HPC resources
 1. SPOKE 1 FUTURE HPC & BIG DATA / FLAGSHIP 3: Survey of State-of-the-art Approaches and Gap Analysis on HPC dev tools https://www.supercomputing-icsc.it/wp-content/uploads/2024/01/FL3_D4.pdf
 1. Pilot-Quantum: A Quantum-HPC Middleware for Resource, Workload and Task Management https://arxiv.org/abs/2412.18519
 1. How to Build a Quantum Supercomputer: Scaling Challenges and Opportunities https://arxiv.org/abs/2411.10406v2
+1. Demistifying HPC-Quantum integration: it’s all about scheduling https://github.com/HPQCI/HPQCI.github.io/raw/main/downloads/P_Viviani-HPQCI_keynote.pdf
 
 ## Applications
 1. Defining quantum-ready primitives for hybrid HPC-QC supercomputing: a case study in Hamiltonian simulation https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2025.1528985/full
